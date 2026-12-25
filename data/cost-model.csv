@@ -1,0 +1,10 @@
+item,category,mass_g_reference,price_cny_per_kg,fixed_low_cny,fixed_high_cny,evidence,notes
+普通面粉,ingredient,300,3,,,estimate,研究报价假设
+全麦面粉,ingredient,150,4.5,,,estimate,研究报价假设
+熟黄豆粉,ingredient,80,9.8,,,listing,食品商务网挂牌价
+大豆油,ingredient,55,8.9,,,market,福州粮油批发市场2026-12-21散装一级
+带骨小鱼干,ingredient,20,36,,,listing,惠农网18元每斤；食品级鱼粉实际规格和成本待核实
+碘盐,fixed,,,0.02,0.02,estimate,仅计成本；钠和碘含量待测
+维生素矿物质及胆碱强化,budget,,,0.30,0.60,estimate,未取得定制配方和精确报价；非添加剂用量
+EPA_DHA强化,budget,,,0.20,0.30,estimate,未验证有效成分规格和缺口
+加工包装,budget,,,0.30,0.60,estimate,工厂实际报价待询

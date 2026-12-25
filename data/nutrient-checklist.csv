@@ -1,0 +1,51 @@
+id,nutrient,unit,reference_type,reference_target,upper_limit,measured_amount,verification_status,notes
+energy,能量,kcal,design,2500,,,pending,设计单元；随个体活动调整
+protein,蛋白质,g,RNI,65,,,pending,需核查蛋白质质量；参考表AMDR 10–20%E
+carbohydrate,碳水化合物,%E,AMDR,50–65,,,pending,添加糖另行控制
+fat,总脂肪,%E,AMDR,20–30,,,pending,饱和脂肪及反式脂肪另行控制
+fiber,膳食纤维,g,AI,25–30,,,pending,
+linoleic_acid,亚油酸,%E,AI,4,,,pending,
+alpha_linolenic_acid,α-亚麻酸,%E,AI,0.6,,,pending,
+omega6_total,n-6多不饱和脂肪酸,%E,AMDR,2.5–9.0,,,pending,
+omega3_total,n-3多不饱和脂肪酸,%E,AMDR,0.5–2.0,,,pending,
+epa_dha,EPA+DHA,g,AMDR,0.25–2.0,,,pending,与ALA分开核查
+saturated_fat,饱和脂肪,%E,AMDR,<10,,,pending,
+histidine,组氨酸,mg,,,,,pending,按照经核实的氨基酸需求和消化率核算；含硫及芳香族氨基酸组合另评估
+isoleucine,异亮氨酸,mg,,,,,pending,按照经核实的氨基酸需求和消化率核算；含硫及芳香族氨基酸组合另评估
+leucine,亮氨酸,mg,,,,,pending,按照经核实的氨基酸需求和消化率核算；含硫及芳香族氨基酸组合另评估
+lysine,赖氨酸,mg,,,,,pending,按照经核实的氨基酸需求和消化率核算；含硫及芳香族氨基酸组合另评估
+methionine,蛋氨酸,mg,,,,,pending,按照经核实的氨基酸需求和消化率核算；含硫及芳香族氨基酸组合另评估
+phenylalanine,苯丙氨酸,mg,,,,,pending,按照经核实的氨基酸需求和消化率核算；含硫及芳香族氨基酸组合另评估
+threonine,苏氨酸,mg,,,,,pending,按照经核实的氨基酸需求和消化率核算；含硫及芳香族氨基酸组合另评估
+tryptophan,色氨酸,mg,,,,,pending,按照经核实的氨基酸需求和消化率核算；含硫及芳香族氨基酸组合另评估
+valine,缬氨酸,mg,,,,,pending,按照经核实的氨基酸需求和消化率核算；含硫及芳香族氨基酸组合另评估
+vitamin_a,维生素A,µg RAE,RNI,770,3000,,pending,UL适用形式参照DRIs
+vitamin_d,维生素D,µg,RNI,10,50,,pending,
+vitamin_e,维生素E,mg α-TE,AI,14,700,,pending,
+vitamin_k,维生素K,µg,AI,80,,,pending,
+vitamin_b1,维生素B1,mg,RNI,1.4,,,pending,
+vitamin_b2,维生素B2,mg,RNI,1.4,,,pending,
+niacin,烟酸（B3）,mg NE,RNI,15,,,pending,UL因具体形式而异；专业复核
+pantothenic_acid,泛酸（B5）,mg,AI,5,,,pending,
+vitamin_b6,维生素B6,mg,RNI,1.4,60,,pending,
+biotin,生物素（B7）,µg,AI,40,,,pending,
+folate,叶酸（B9）,µg DFE,RNI,400,1000,,pending,UL对应合成叶酸；不可将不同形式混算
+vitamin_b12,维生素B12,µg,RNI,2.4,,,pending,
+vitamin_c,维生素C,mg,RNI,100,2000,,pending,
+choline,胆碱,mg,AI,450,3000,,pending,
+calcium,钙,mg,RNI,800,2000,,pending,
+phosphorus,磷,mg,RNI,710,3500,,pending,
+potassium,钾,mg,AI,2000,,,pending,
+sodium,钠,mg,AI,1500,,,pending,DRIs慢病预防建议不超过2000 mg
+magnesium,镁,mg,RNI,320,,,pending,
+chloride,氯,mg,AI,2300,,,pending,
+iron,铁,mg,RNI,12,42,,pending,
+iodine,碘,µg,RNI,120,600,,pending,
+zinc,锌,mg,RNI,12,40,,pending,
+selenium,硒,µg,RNI,60,400,,pending,
+copper,铜,mg,RNI,0.8,8,,pending,
+fluoride,氟,mg,AI,1.5,3.5,,pending,饮水等外部来源须计入；不得盲目强化
+chromium,铬,µg,AI,35,,,pending,
+manganese,锰,mg,AI,4.5,11,,pending,
+molybdenum,钼,µg,RNI,25,900,,pending,
+water,水,mL,,,,,pending,干制食品不供应足够水；需按实际环境和活动考虑饮水与总水供给
